@@ -15,17 +15,17 @@ export default {
         textSecondary: 'hsl(220, 15%, 40%)',
       },
       borderRadius: {
-        'sm': '6px',
-        'md': '12px',
-        'lg': '20px',
+        lg: '20px',
+        md: '12px',
+        sm: '6px',
       },
       spacing: {
-        'sm': '8px',
-        'md': '16px',
-        'lg': '24px',
+        lg: '24px',
+        md: '16px',
+        sm: '8px',
       },
       boxShadow: {
-        'card': '0 4px 16px hsla(0, 0%, 0%, 0.08)',
+        card: '0 4px 16px hsla(0, 0%, 0%, 0.08)',
       },
       animation: {
         'fade-in': 'fadeIn 250ms cubic-bezier(0.22,1,0.36,1)',
